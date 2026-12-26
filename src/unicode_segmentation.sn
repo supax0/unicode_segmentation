@@ -1,0 +1,10 @@
+// Text boundaries, UAX #29 (Unicode 18.0.0): the characters a reader sees, words and sentences.
+
+module grapheme { ar: عناقيد };
+module sentence { ar: جمل };
+module tables { ar: جداول };
+module word { ar: كلمات };
+
+عام استورد تقطيع_يونيكود.جمل;
+عام استورد تقطيع_يونيكود.عناقيد;
+عام استورد تقطيع_يونيكود.كلمات;

@@ -1,0 +1,12 @@
+[package]
+name = "unicode_segmentation"
+version = "0.1.2"
+description = "The boundaries of characters, words and sentences in Unicode text (UAX #29)"
+license = "MIT AND Unicode-3.0"
+repository = "https://github.com/supax0/unicode_segmentation"
+
+[package.names]
+ar = "تقطيع_يونيكود"
+
+[lib]
+path = "src/unicode_segmentation.sn"
